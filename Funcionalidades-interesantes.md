@@ -65,3 +65,53 @@ def generate_certificate_pdf(request, course_id):
     p.save()
     buffer.seek(0)
     return FileResponse(buffer, as_attachment=True, filename='certificado.pdf')
+
+
+**Implementación:**
+   - **Búsqueda de categorías por nombre:**
+ 
+Descripción: El usuario puede buscar cursos escribiendo parte del nombre en un campo de búsqueda.
+Archivo: app/views.py
+class CategoryListView(View):
+    template_name = 'pages/categories.html'  
+ 
+    def get(self, request):
+        search_query = request.GET.get('q', '')  #
+        if search_query:
+            categories = Category.objects.filter(
+                name__icontains=search_query
+            ) | Category.objects.filter(
+                description__icontains=search_query
+            )
+        else:
+            categories = Category.objects.all()
+        context = {
+            'categories': categories,
+            'title': 'Todas las Categorías',
+ 
+       
+            'search_query': search_query
+        }
+        return render(request, self.template_name, context)
+
+**Carrito de compras y pago de cursos:**
+
+Descripción: Los usuarios pueden añadir cursos al carrito y procesar el pago; al confirmar se crean los registros de Payment.
+Archivo: app/views.py
+Implementación: 
+@login_required
+def pay_cart(request):
+ 
+    if request.method == 'POST':
+        cart_items = Cart.objects.filter(user=request.user).select_related('course')
+        for item in cart_items:
+            Payment.objects.create(
+                curso=item.course,
+                usuario=request.user,
+                amount=item.course.certification_price,
+                date=timezone.now(),
+                transaction_id=f"TX-{timezone.now().timestamp()}-{item.course.id}",
+                state='PAID'
+            )
+        cart_items.delete()
+        return redirect('cart')
