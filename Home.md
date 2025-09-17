@@ -47,3 +47,6 @@ No se deben deshabilitar los tokens CSRF salvo que sea estrictamente necesario (
 Nunca se deben mostrar mensajes de error con información sensible al usuario.
 Las vistas deben retornar únicamente HttpResponse, JsonResponse o render.
 Toda vista que requiera autenticación debe estar decorada con @login_required o method_decorator.
+
+## Índice
+- [Entregable](Entregable)
