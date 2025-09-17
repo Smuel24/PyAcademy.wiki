@@ -50,3 +50,4 @@ Toda vista que requiera autenticación debe estar decorada con @login_required o
 
 ## Índice
 - [Entregable](Entregable)
+- [Guía de estilo de programación](Guía de estilo de programación)
