@@ -20,3 +20,8 @@ Cada uno contribuye: usuarios generan demanda/feedback, instructores aportan con
 
 **Beneficio de la propuesta**  
 Ofrece acceso asequible a educación en Python para mejorar habilidades/empleabilidad; automatiza ventas/gestión para reducir costos y escalar catálogo en la academia. Académicamente, aplica conceptos como diseño modular y testing. Potencial open-source para reutilización comunitaria, cerrando brecha de habilidades tecnológicas con solución accesible.
+
+**Guía de estilo de codificación**
+Nombres claros y consistentes Variables y funciones en snake_case: total_sales, calculate_discount. Clases en PascalCase: UserProfile, PaymentService. Constantes en mayúsculas: MAX_RETRIES = 3. Indentación y formato Usar 4 espacios por nivel de indentación. Una línea no debe superar los 100 caracteres. Espacios alrededor de operadores (a + b, no a+b). Funciones y clases Funciones cortas y enfocadas, máximo 30 líneas. Una clase debe tener una única responsabilidad. Comentarios y documentación Documentar cada función con un docstring que explique propósito, parámetros y retorno. Los comentarios deben explicar el por qué, no el qué. Control de errores Manejar excepciones con mensajes claros. Prohibido dejar bloques try/except vacíos. Estructura del proyecto Separar por módulos: models/, views/, services/, tests/. Nombres de archivos en minúsculas y descriptivos
+
+**Configuración del editor:** Activamos el formateo automático Reglas principales de PEP 8: Indentación de 4 espacios. Nombres en snake_case para funciones y variables. Nombres en PascalCase para clases. Líneas con máximo 79 caracteres. Importaciones ordenadas: primero estándar, luego externas, luego internas.
