@@ -34,7 +34,7 @@ def update_progress_video(request, slug, resource_id):
     return JsonResponse({'error': 'Método no permitido'}, status=405)
  
 **Generación de certificados en PDF:**
- *Descripción:* Cuando el estudiante finaliza un curso, el sistema genera automáticamente un certificado en formato PDF con sus datos.
+   *Descripción:* Cuando el estudiante finaliza un curso, el sistema genera automáticamente un certificado en formato PDF con sus datos.
  
 Archivos: View.py, models.py y course_content 
  
