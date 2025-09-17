@@ -5,7 +5,9 @@
 
  
 **2. Modelo verbal definitive** 
-En qué consiste el proyecto 
+
+
+*En qué consiste el proyecto*
 PyAcademy es un proyecto académico enfocado en la creación de una plataforma web 
 educativa destinada a la enseñanza de programación en Python. Esta aplicación tiene como 
 propósito principal facilitar la venta de servicios educativos, tales como cursos en línea, 
