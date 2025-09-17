@@ -1,7 +1,7 @@
 Welcome to the PyAcademy wiki!
 
 por:
-Andrés David Echeverri Barrientos 
+Andrés David Echeverri Barrientos y
 Samuel Molina Echeverri
 
 **En qué consiste el proyecto**  
